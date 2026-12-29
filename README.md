@@ -6,6 +6,7 @@ Cette archive rassemble des notes, pistes de recherche et brouillons autour de l
 
 - [Version actuellement publiée](docs/version-publiee/README.md)
 - [Version du fichier joint](docs/fichier-joint/README.md)
+- [Note exploratoire : fluides, géologie, vision et réalité virtuelle](docs/synthese-fluides-geologie-vision-vr.md)
 
 ## À propos du découpage
 
