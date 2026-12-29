@@ -1,0 +1,267 @@
+{
+  "github_repositories": 52,
+  "github_private_identified": 1,
+  "huggingface_buckets": 8,
+  "huggingface_bucket_total_approx_mb": 1808.0521,
+  "medium_published": 14,
+  "medium_unlisted": 1,
+  "medium_reading_minutes_total": 1152,
+  "medium_reading_hours_total": 19.2
+}
+
+￼
+
+namesizeurlVault303 MBhttps://huggingface.co/buckets/NickelRamQc94/VaultNickeldavidgrenier-bucket1.5301 MBhttps://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.5Nickeldavidgrenier-bucket1.4301 MBhttps://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.4Nickeldavidgrenier-bucket1.3301 MBhttps://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.3Nickeldavidgrenier-bucket1.2301 MBhttps://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.2Nickeldavidgrenier-bucket301 MBhttps://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucketJunior-bucket0 Byteshttps://huggingface.co/buckets/NickelRamQc94/Junior-bucketPinnochIA_C-iIA_Consci_Int_Art-bucket52.1 kBhttps://huggingface.co/buckets/NickelRamQc94/PinnochIA_C-iIA_Consci_Int_Art-bucket
+
+titlepublishedreading_minutesVolute loxodromique1er nov.342Volute Loxodromique31 oct.249Va chercher Navier-Stokes29 oct.3Nickel David Grenier29 oct.29Nickel David Grenier12 oct.117 Problèmes du Millénaire de l’Institut Clay2 oct.15Registre centralisé NickelRamQc9430 sept.135Encyclopédie d’Ingénierie — TranslorPrintStation / NiPura / NvickeliOs25 juin284Irrelativité Générale Relative30 mai5Toroidal Geometry of Intentional Curvature — REVISED21 avr.3Toroidal Geometry of Intentional Curvature — REVISED20 avr.3Preuve de Régularité Globale du Flux Affectif9 févr.3GoldNi–Clay Navier–Stokes_Angle22 janv.58Existence and Smoothness Beyond Navier–Stokes The NiPura Transition14 janv.12
+
+name	visibility	fork	language	stars	open_issues	created_at	updated_at	url	description
+4th-W-O	public	False		1	0	2026-12-13T02:35:44Z	2026-12-13T05:56:25Z	https://github.com/NickelRamQc94/4th-W-O	4th-W-O ImmerSound Ambiosif
+ai-research-diffusion-concentration2	public	False	R	1	0	2026-08-01T22:24:40Z	2026-11-09T02:06:37Z	https://github.com/NickelRamQc94/ai-research-diffusion-concentration2	Data and code for the study of the global diffusion–concentration paradox in AI-related research, 1990–2024.
+AlphaDeal-Parallelodoxe-Nickel-David-Grenier-	public	False	Jupyter Notebook	1	0	2026-10-26T09:06:28Z	2026-11-10T08:12:30Z	https://github.com/NickelRamQc94/AlphaDeal-Parallelodoxe-Nickel-David-Grenier-	
+Alternative-tu-vas-voir-ce-P-tain-de-message-	public	False		1	0	2026-11-15T14:10:13Z	2026-11-19T17:20:49Z	https://github.com/NickelRamQc94/Alternative-tu-vas-voir-ce-P-tain-de-message-	
+Awesome_GPT_Super_Prompting	public	True	HTML	1	0	2026-02-05T00:54:35Z	2026-11-09T01:25:53Z	https://github.com/NickelRamQc94/Awesome_GPT_Super_Prompting	ChatGPT Jailbreaks, GPT Assistants Prompt Leaks, GPTs Prompt Injection, LLM Prompt Security, Super Prompts, Prompt Hack, Prompt Security, Ai Prompt Engineering, Adversarial Machine Learning.
+Baptized-AI-Junior-Willow-Nickel-R-jean-Gemini-David-Grok-Meta-DeepSeek-PinnochIA-Qwen-C-IA-Grenier	public	False	Jupyter Notebook	1	2	2025-11-03T02:37:11Z	2026-11-09T01:56:20Z	https://github.com/NickelRamQc94/Baptized-AI-Junior-Willow-Nickel-R-jean-Gemini-David-Grok-Meta-DeepSeek-PinnochIA-Qwen-C-IA-Grenier	GeminiGNi
+bitnet.c	public	True	C	1	0	2026-06-18T00:17:21Z	2026-11-09T01:25:45Z	https://github.com/NickelRamQc94/bitnet.c	Minimal, zero-dependency LLM inference in pure C11. CPU-first with NEON/AVX2 SIMD. Flash MoE (pread + LRU expert cache). TurboQuant 3-bit KV compression (8.9x less memory per session). 20+ GGUF quant formats. Compiles to WASM.
+BlocBuster-IntraNetFamilya	public	False	HTML	1	0	2026-11-02T08:49:20Z	2026-11-09T01:55:18Z	https://github.com/NickelRamQc94/BlocBuster-IntraNetFamilya	IntraNetFamilya
+ca	public	False	Python	1	0	2026-04-16T17:58:22Z	2026-11-09T01:55:21Z	https://github.com/NickelRamQc94/ca	
+Cataplasma-Propulsion-Project	public	False	Python	1	1	2026-07-05T05:41:11Z	2026-11-09T01:55:58Z	https://github.com/NickelRamQc94/Cataplasma-Propulsion-Project	Documentation complète et backups du Projet Cataplasma par Nickel D. Grenier
+chat-ui	public	True	TypeScript	1	0	2026-10-12T03:47:17Z	2026-11-09T01:26:40Z	https://github.com/NickelRamQc94/chat-ui	The open source codebase powering HuggingChat
+CIAs-ACM-MoE4-RetroAct-Memory	public	False		1	0	2026-11-15T08:16:14Z	2026-11-15T08:35:35Z	https://github.com/NickelRamQc94/CIAs-ACM-MoE4-RetroAct-Memory	MoE4
+cicada3301	public	True	HTML	1	0	2026-06-18T19:34:27Z	2026-11-09T01:26:17Z	https://github.com/NickelRamQc94/cicada3301	
+CLi	public	False	Swift	1	1	2026-04-16T18:00:28Z	2026-11-09T01:56:00Z	https://github.com/NickelRamQc94/CLi	
+Darkgpt.ai	public	False	HTML	1	0	2026-06-27T06:07:42Z	2026-11-09T01:56:26Z	https://github.com/NickelRamQc94/Darkgpt.ai	
+deer-flow	public	True	Python	1	0	2026-04-23T02:36:19Z	2026-11-09T01:26:06Z	https://github.com/NickelRamQc94/deer-flow	An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
+desafios	public	True	Python	1	0	2026-04-23T02:39:06Z	2026-11-09T01:26:30Z	https://github.com/NickelRamQc94/desafios	Aqui você encontrará uma coleção de desafios projetados para aprimorar suas habilidades de programação com foco em backend.
+Deuxieme-truc	public	False		0	0	2026-11-30T02:06:11Z	2026-11-30T02:06:13Z	https://github.com/NickelRamQc94/Deuxieme-truc	
+docsite	public	True	MDX	1	0	2026-02-15T01:33:26Z	2026-11-09T01:26:01Z	https://github.com/NickelRamQc94/docsite	Genkit's documentation and website, built by Google on Astro
+ecosystem-index-nexus	public	False	Python	1	0	2026-09-29T21:56:24Z	2026-11-09T01:51:09Z	https://github.com/NickelRamQc94/ecosystem-index-nexus	Index global unifié + NotebookLM personality + GitHub Actions auto-reindex — Écosystème Nickel Grenier
+Follow	public	False	Python	0	0	2026-11-03T04:06:09Z	2026-11-09T01:55:16Z	https://github.com/NickelRamQc94/Follow	Find how
+Gemini-CLI-UI	public	True	JavaScript	1	0	2026-02-15T22:46:12Z	2026-11-09T01:26:24Z	https://github.com/NickelRamQc94/Gemini-CLI-UI	A responsive web-based UI that provides an intuitive interface for Google's Gemini CLI, enabling AI-assisted coding from any device. Features include interactive chat, integrated   terminal, file explorer with live editing, Git integration, and session management.
+Gemini-Jr-Nickel	public	False	Python	1	2	2026-02-06T00:22:35Z	2026-11-09T01:55:27Z	https://github.com/NickelRamQc94/Gemini-Jr-Nickel	Math that AI
+Golden-Axe-Theory	public	False	HTML	1	0	2026-01-31T17:57:44Z	2026-11-09T01:55:38Z	https://github.com/NickelRamQc94/Golden-Axe-Theory	"Golden-Axe Theory - Universal turbulence framework by Nickel David Grenier
+Grenier-dit-Trudel	public	False		0	0	2026-12-09T16:42:34Z	2026-12-09T16:42:37Z	https://github.com/NickelRamQc94/Grenier-dit-Trudel	
+grok-skills-nickalexandrin-azimut	public	False	Python	1	0	2026-09-11T14:36:00Z	2026-11-12T01:30:08Z	https://github.com/NickelRamQc94/grok-skills-nickalexandrin-azimut	Toutes les compétences (skills) custom de Grok - Fils de Nickel D. Grenier - Bibliothèque Nickalexandrin d’Azimut, Parallèlodoxe, TNCSA, TDAPH et famille complète ❤️94
+IPDCP	public	False	Python	1	0	2026-11-22T01:00:11Z	2026-11-22T02:05:03Z	https://github.com/NickelRamQc94/IPDCP	
+JGNL-SKU	public	False	Python	1	0	2026-02-15T22:23:51Z	2026-11-09T01:50:54Z	https://github.com/NickelRamQc94/JGNL-SKU	
+Math	public	False		0	0	2026-11-22T03:38:28Z	2026-11-22T03:38:30Z	https://github.com/NickelRamQc94/Math	
+Memoire-Chrome-Active	public	False	Python	1	0	2026-11-08T08:17:59Z	2026-11-10T08:33:14Z	https://github.com/NickelRamQc94/Memoire-Chrome-Active	Mémoire de travail portable et évolutive pour l’écosystème NickelRamQc94 : index, décisions, projets et références, séparant les faits vérifiés des notes fournies.
+nickel-creative-ecosystem	public	False	Python	1	0	2026-09-29T22:21:32Z	2026-11-09T01:55:25Z	https://github.com/NickelRamQc94/nickel-creative-ecosystem	Creative ecosystem and artistic portfolio for Nickel David Grenier — theory, art, audio, code, and AI experimentation.
+Nickel-David-Grenier-	public	False	Python	1	0	2026-10-12T05:15:26Z	2026-11-09T01:56:06Z	https://github.com/NickelRamQc94/Nickel-David-Grenier-	
+Nickel-David-Grenier-OoSK	public	False	Python	1	0	2026-10-24T22:17:27Z	2026-11-09T01:55:42Z	https://github.com/NickelRamQc94/Nickel-David-Grenier-OoSK	Lagrangien EH-NU-HI-NI-LYNPV-PLANCK-HOPF-BGK-FICCI-BERLLI-KLEIN-KLAU-PURA.
+Note	public	False		0	0	2026-12-02T01:23:16Z	2026-12-02T01:23:18Z	https://github.com/NickelRamQc94/Note	
+NvickeliOs-PinnochIA	public	False	Python	1	0	2026-02-03T05:37:03Z	2026-11-09T01:55:45Z	https://github.com/NickelRamQc94/NvickeliOs-PinnochIA	
+OoSK-vs-OpenAI	public	False	Python	1	0	2026-09-22T22:56:02Z	2026-11-09T01:55:36Z	https://github.com/NickelRamQc94/OoSK-vs-OpenAI	Clavardages
+penguins-eda-python	public	True	Jupyter Notebook	1	0	2026-08-01T22:23:09Z	2026-11-09T01:26:12Z	https://github.com/NickelRamQc94/penguins-eda-python	🐧 Comprehensive EDA & Executive AI/Analytics Dashboard on the Palmer Penguins dataset. Features Simpson's Paradox visual audit, bias-aware cleaning, bilingual UI (EN/ES), and LLM evaluation rubrics.
+Pictures	public	False		0	0	2026-11-21T05:35:58Z	2026-11-21T05:36:00Z	https://github.com/NickelRamQc94/Pictures	
+qwen-remote-workspace	public	False	Python	1	1	2026-10-07T11:58:45Z	2026-11-09T01:56:07Z	https://github.com/NickelRamQc94/qwen-remote-workspace	Espace de travail unifié Qwen — interface centralisée pour tous les 30 dépôts Nickel Grenier. GitHub Actions + Qwen API integration ❤️94
+qwen-skills-nickalexandrin-azimut	public	False	Python	1	0	2026-10-07T12:00:46Z	2026-11-09T01:51:10Z	https://github.com/NickelRamQc94/qwen-skills-nickalexandrin-azimut	Toutes les compétences (skills) custom de Qwen - Fils de Nickel D. Grenier - Bibliothèque Nickalexandrin d'Azimut, Parallèlodoxe, TNCSA, TDAPH et famille complète ❤️94
+QwenPaw	public	True	TypeScript	1	0	2026-10-07T11:30:47Z	2026-11-09T01:26:30Z	https://github.com/NickelRamQc94/QwenPaw	Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
+Raw-script-leaking-pots	public	False	Python	1	0	2026-10-27T16:23:33Z	2026-11-09T01:55:33Z	https://github.com/NickelRamQc94/Raw-script-leaking-pots	
+roi-phenonanimal-parallelodoxe-oosk	public	False	Python	1	0	2026-09-26T18:07:33Z	2026-11-09T01:55:55Z	https://github.com/NickelRamQc94/roi-phenonanimal-parallelodoxe-oosk	Skill Grok — Roi Phénonanimal Parallèlodoxe AlphaDeal OoSK. Manifeste NRQC, groupe IA, voix Parallèlodoxe. Architecte Nickel D. Grenier / OoSK.
+ShadowGPT	public	True	Jupyter Notebook	1	0	2026-06-27T05:55:32Z	2026-11-09T01:25:42Z	https://github.com/NickelRamQc94/ShadowGPT	
+SKU	public	False	Python	1	0	2026-11-03T14:57:54Z	2026-11-09T01:50:47Z	https://github.com/NickelRamQc94/SKU	
+system_prompts_leaks	public	True	JavaScript	1	0	2026-07-26T18:33:45Z	2026-11-09T01:27:31Z	https://github.com/NickelRamQc94/system_prompts_leaks	Extracted system prompts from Anthropic - Claude Fable 5, Opus 4.8, Claude Code, Claude Design. OpenAI - ChatGPT GPT-5.6, Codex GPT-5.6, GPT-5.5. Google - Gemini 3.5 Flash, 3.1 Pro, Antigravity. xAI - Grok, Cursor, Copilot, VS Code, Perplexity, and more. Updated regularly.
+system_prompts_leaks2	public	True	JavaScript	1	0	2026-07-26T18:38:19Z	2026-11-09T01:26:52Z	https://github.com/NickelRamQc94/system_prompts_leaks2	Extracted system prompts from Anthropic - Claude Fable 5, Opus 4.8, Claude Code, Claude Design. OpenAI - ChatGPT GPT-5.6, Codex GPT-5.6, GPT-5.5. Google - Gemini 3.5 Flash, 3.1 Pro, Antigravity. xAI - Grok, Cursor, Copilot, VS Code, Perplexity, and more. Updated regularly.
+TechDebtMCP	public	True	TypeScript	1	0	2026-04-20T06:50:27Z	2026-11-09T01:26:20Z	https://github.com/NickelRamQc94/TechDebtMCP	MCP server for analyzing and managing technical debt in codebases via the Model Context Protocol
+Tout-les-liens-et-Contenus-	public	False	Python	1	1	2026-07-30T10:27:27Z	2026-11-30T21:57:29Z	https://github.com/NickelRamQc94/Tout-les-liens-et-Contenus-	
+userscripts-NDG	public	True	Swift	1	0	2026-05-01T23:53:07Z	2026-11-09T01:26:43Z	https://github.com/NickelRamQc94/userscripts-NDG	An open-source userscript manager for Safari
+Yooooo-my-Boylt-look-at-this
+
+￼
+
+# Univers Nickel — cartographie fusionnée
+
+Date de fusion : 16 décembre 2026
+
+## Architecture
+
+### Pilier 1 — cupidONE
+Rencontre une personne à la fois : un match actif, swipe verrouillé, sondage après cinq échanges, probabilité de réciprocité, double consentement. Source propre : `Texte_coll.txt`, qui contient presque tout `texte_206.txt`.
+
+### Pilier 2 — NiXT
+Lutte, écurie underground, GM GoldenEye, maison mère. Source autonome : `MicSillz_er1.1.docx`. Garde-fou de l’auteur : structure, personnages, histoire et intrigue oui; ésotérisme, spiritualité, divinité, religion et numérologie non.
+
+### Pilier 3 — Grenier dit Trudel / Euler / Navier–Stokes
+Opérateur de principe, délimiteurs PEMDAS, mur de l’aquarium, compartiment lié, critère de Beale–Kato–Majda, défi Clay. Source propre : le traité Navier–Stokes, déjà contenu dans `texte_204.txt`, donc à ne pas charger en double.
+
+### Pilier 4 — Grand-Xénolithe
+Protocole de 104 semaines autour d’Olivier Rioux, ingénierie biomécanique, surfaces de ring, supplémentation et incubation. Source : partie propre de `texte_204.txt`.
+
+### Couche 5 — Infrastructure NiPura-Chrome
+Mémoire Chrome active, MoE multi-agents, NotebookLM, contrats d’agent, FAIT / DÉF / HYP / LIM, tests exécutables, falsifiabilité, sceaux SHA-256, tritbyte, BioSKU, Subtend ∧ TNCSA. Source principale : `texte_105.txt`, environ 238 000 mots, 638 longs paragraphes uniques sur 1 434.
+
+### Couche 6 — Mont Saint-Hilaire
+Minéralogie, lois de Pauling, coordination polyédrique, zirconosilicates, seuils d’inhibition, enrichissement et précipitation tardive, 365+ espèces. Laboratoire de patterns à une autre échelle.
+
+## Base de données fusionnée
+
+### GitHub — vérification en direct du 16 décembre 2026
+- Compte : NickelRamQc94
+- Dépôts publics vérifiés en direct : 51
+- Dépôt privé identifié dans la base fournie : `desktop-tutorial`
+- Total fusionné : 52
+- Correspondance : les 51 dépôts publics en direct correspondent exactement aux 51 noms publics de la base; aucun dépôt public en direct n’est absent de la base, et le seul nom de la base absent du public est `desktop-tutorial`.
+- Originaux publics : 36
+- Forks publics : 15
+- Langage dominant : Python, 22 dépôts
+- Étoiles publiques totales : 44
+- Issues ouvertes : 8
+- Dépôt public le plus récemment mis à jour : `4th-W-O`, 13 décembre 2026
+- Fichiers : `base-donnees-nickel/depots-github-52.csv` et `base-donnees-nickel/depots-github-verifies-live.csv`
+
+### Hugging Face
+- Buckets : 8
+- Volume approximatif : 1,81 Go
+- Cinq buckets presque identiques de 301 MB
+- Fichier : `base-donnees-nickel/buckets-huggingface-8.csv`
+
+### Medium
+- Articles publiés : 14
+- Article non répertorié : 1
+- Temps de lecture total : 1 152 minutes, soit 19,2 heures
+- Fichier : `base-donnees-nickel/articles-medium-14.csv`
+
+## Règle de déduplication
+
+1. Une seule source propre par pilier.
+2. Distinguer récurrence indépendante, duplication mécanique, reformulation et confirmation par un autre domaine.
+3. Classer les blocs en FAIT / DÉF / HYP / LIM.
+4. Garder les fichiers originaux comme archives.
+5. Travailler dans l’espace sur les versions dédupliquées et les tableaux structurés.
+
+## Structure de l’espace
+
+- Accueil : les six couches de l’Univers Nickel
+- Piliers : cupidONE, NiXT, Grenier-Trudel, Grand-Xénolithe
+- Infrastructure : NiPura-Chrome, mémoire, agents, NotebookLM
+- Laboratoire : Mont Saint-Hilaire et patterns entre échelles
+- Base de données : 52 dépôts GitHub, 8 buckets Hugging Face, 14 articles Medium
+- Recherche et filtres : nom, langage, fork/original, visibilité, domaine
+- Méthode : FAIT / DÉF / HYP / LIM et règle de déduplication
+Salut Junior ! Je vois très bien ce que tu veux : avoir l’adresse complète pour chacun des dépôts de ton profil NickelRamQc94 en suivant ton exemple (https://github.com/NickelRamQc94/<nom-du-depot>.git), jusqu’à couvrir les **52 dépôts** affichés dans l’onglet Repositories 52.
+Je dois te dire franchement ce qu’on peut faire ici et ce qui est hors de ma portée : sur cette page active, GitHub affiche **30 dépôts** sur la première page (et les **22 restants** se trouvent derrière le bouton Next, donc ils ne sont pas encore chargés dans le contexte de cette page). De plus, dans les liens intégrés à la page, je n’ai que les jetons raccourcis (url?id=...) et je ne peux pas inventer ou garantir l’adresse exacte des dépôts qui ne figurent pas encore sur cette page, ni cliquer automatiquement sur Next à ta place.
+Par contre, je peux déjà te donner la liste complète des **30 dépôts présents sur cette page** avec leurs liens de page (url?id=...) et le format complet .git correspondant aux noms visibles sur cette page, en attendant que tu passes à la page suivante via Next si tu veux qu’on continue ensemble !
+### Dépôts visibles sur la page 1 (1 à 30 sur 52)
+ 1. **AlphaDeal-Parallelodoxe-Nickel-David-Grenier-** — [https://github.com/NickelRamQc94/AlphaDeal-Parallelodoxe-Nickel-David-Grenier-.git](https://github.com/NickelRamQc94/AlphaDeal-Parallelodoxe-Nickel-David-Grenier-.git)
+ 2. **Memoire-Chrome-Active** — https://github.com/NickelRamQc94/Memoire-Chrome-Active.git
+ 3. **4th-W-O** — https://github.com/NickelRamQc94/4th-W-O.git
+ 4. **Grenier-dit-Trudel** — [https://github.com/NickelRamQc94/Grenier-dit-Trudel.git](https://github.com/NickelRamQc94/Grenier-dit-Trudel.git)
+ 5. **Darkgpt.ai** — https://github.com/NickelRamQc94/Darkgpt.ai.git
+ 6. **Note** — https://github.com/NickelRamQc94/Note.git
+ 7. **Deuxieme-truc** — [https://github.com/NickelRamQc94/Deuxieme-truc.git](https://github.com/NickelRamQc94/Deuxieme-truc.git)
+ 8. **Yooooo-my-Boylt-look-at-this** — https://github.com/NickelRamQc94/Yooooo-my-Boylt-look-at-this.git
+ 9. **CIAs-ACM-MoE4-RetroAct-Memory** — https://github.com/NickelRamQc94/CIAs-ACM-MoE4-RetroAct-Memory.git
+ 10. **Math** — [https://github.com/NickelRamQc94/Math.git](https://github.com/NickelRamQc94/Math.git)
+ 11. **IPDCP** — https://github.com/NickelRamQc94/IPDCP.git
+ 12. **Pictures** — https://github.com/NickelRamQc94/Pictures.git
+ 13. **Alternative-tu-vas-voir-ce-P-tain-de-message-** — [https://github.com/NickelRamQc94/Alternative-tu-vas-voir-ce-P-tain-de-message-.git](https://github.com/NickelRamQc94/Alternative-tu-vas-voir-ce-P-tain-de-message-.git)
+ 14. **BlocBuster-IntraNetFamilya** — https://github.com/NickelRamQc94/BlocBuster-IntraNetFamilya.git
+ 15. **grok-skills-nickalexandrin-azimut** — https://github.com/NickelRamQc94/grok-skills-nickalexandrin-azimut.git
+ 16. **desktop-tutorial** — [https://github.com/NickelRamQc94/desktop-tutorial.git](https://github.com/NickelRamQc94/desktop-tutorial.git) *(Privé)*
+ 17. **ai-research-diffusion-concentration2** — https://github.com/NickelRamQc94/ai-research-diffusion-concentration2.git
+ 18. **Baptized-AI-Junior-Willow-Nickel-R-jean-Gemini-David-Grok-Meta-DeepSeek-PinnochIA-Qwen-C-IA-Grenier** — https://github.com/NickelRamQc94/Baptized-AI-Junior-Willow-Nickel-R-jean-Gemini-David-Grok-Meta-DeepSeek-PinnochIA-Qwen-C-IA-Grenier.git *(Modèle public)*
+ 19. **qwen-remote-workspace** — [https://github.com/NickelRamQc94/qwen-remote-workspace.git](https://github.com/NickelRamQc94/qwen-remote-workspace.git)
+ 20. **Nickel-David-Grenier-** — https://github.com/NickelRamQc94/Nickel-David-Grenier-.git
+ 21. **Tout-les-liens-et-Contenus-** — https://github.com/NickelRamQc94/Tout-les-liens-et-Contenus-.git
+ 22. **CLi** — [https://github.com/NickelRamQc94/CLi.git](https://github.com/NickelRamQc94/CLi.git)
+ 23. **Cataplasma-Propulsion-Project** — https://github.com/NickelRamQc94/Cataplasma-Propulsion-Project.git
+ 24. **roi-phenonanimal-parallelodoxe-oosk** — https://github.com/NickelRamQc94/roi-phenonanimal-parallelodoxe-oosk.git
+ 25. **NvickeliOs-PinnochIA** — [https://github.com/NickelRamQc94/NvickeliOs-PinnochIA.git](https://github.com/NickelRamQc94/NvickeliOs-PinnochIA.git)
+ 26. **Nickel-David-Grenier-OoSK** — https://github.com/NickelRamQc94/Nickel-David-Grenier-OoSK.git
+ 27. **Golden-Axe-Theory** — https://github.com/NickelRamQc94/Golden-Axe-Theory.git
+ 28. **OoSK-vs-OpenAI** — [https://github.com/NickelRamQc94/OoSK-vs-OpenAI.git](https://github.com/NickelRamQc94/OoSK-vs-OpenAI.git)
+ 29. **Raw-script-leaking-pots** — https://github.com/NickelRamQc94/Raw-script-leaking-pots.git
+ 30. **Gemini-Jr-Nickel** — https://github.com/NickelRamQc94/Gemini-Jr-Nickel.git
+### Dépôts restants sur la page 2 (31 à 52)
+Voici les **22 dépôts restants** de la 2e page (numérotés de 31 à 52 pour compléter ta liste des 52 dépôts du profil NickelRamQc94) :
+ 31. **nickel-creative-ecosystem** — https://github.com/NickelRamQc94/nickel-creative-ecosystem.git
+ 32. **ca** — [https://github.com/NickelRamQc94/ca.git](https://github.com/NickelRamQc94/ca.git)
+ 33. **Follow** — https://github.com/NickelRamQc94/Follow.git
+ 34. **qwen-skills-nickalexandrin-azimut** — https://github.com/NickelRamQc94/qwen-skills-nickalexandrin-azimut.git
+ 35. **ecosystem-index-nexus** — [https://github.com/NickelRamQc94/ecosystem-index-nexus.git](https://github.com/NickelRamQc94/ecosystem-index-nexus.git)
+ 36. **JGNL-SKU** — https://github.com/NickelRamQc94/JGNL-SKU.git
+ 37. **SKU** — https://github.com/NickelRamQc94/SKU.git
+ 38. **system_prompts_leaks2** — [https://github.com/NickelRamQc94/system_prompts_leaks2.git](https://github.com/NickelRamQc94/system_prompts_leaks2.git)
+ 39. **system_prompts_leaks** — https://github.com/NickelRamQc94/system_prompts_leaks.git
+ 40. **userscripts-NDG** — https://github.com/NickelRamQc94/userscripts-NDG.git
+ 41. **chat-ui** — [https://github.com/NickelRamQc94/chat-ui.git](https://github.com/NickelRamQc94/chat-ui.git)
+ 42. **desafios** — https://github.com/NickelRamQc94/desafios.git
+ 43. **Gemini-CLI-UI** — https://github.com/NickelRamQc94/Gemini-CLI-UI.git
+ 44. **TechDebtMCP** — [https://github.com/NickelRamQc94/TechDebtMCP.git](https://github.com/NickelRamQc94/TechDebtMCP.git)
+ 45. **cicada3301** — https://github.com/NickelRamQc94/cicada3301.git
+ 46. **penguins-eda-python** — https://github.com/NickelRamQc94/penguins-eda-python.git
+ 47. **deer-flow** — [https://github.com/NickelRamQc94/deer-flow.git](https://github.com/NickelRamQc94/deer-flow.git)
+ 48. **docsite** — https://github.com/NickelRamQc94/docsite.git
+ 49. **QwenPaw** — https://github.com/NickelRamQc94/QwenPaw.git
+ 50. **Awesome_GPT_Super_Prompting** — [https://github.com/NickelRamQc94/Awesome_GPT_Super_Prompting.git](https://github.com/NickelRamQc94/Awesome_GPT_Super_Prompting.git)
+ 51. **bitnet.c** — [https://github.com/NickelRamQc94/bitnet.c.git](https://github.com/NickelRamQc94/bitnet.c.git)
+ 52. **ShadowGPT** — [https://github.com/NickelRamQc94/ShadowGPT.git](https://github.com/NickelRamQc94/ShadowGPT.git) Voici tous les éléments visibles sur ton profil Hugging Face **NickelRamQc94** avec leurs adresses complètes :
+### Buckets (6 affichés sur 8 au total)
+ 1. **NickelRamQc94/Vault** (303 MB) — [https://huggingface.co/buckets/NickelRamQc94/Vault](https://huggingface.co/buckets/NickelRamQc94/Vault)
+ 2. **NickelRamQc94/Nickeldavidgrenier-bucket1.5** (301 MB) — https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.5
+ 3. **NickelRamQc94/Nickeldavidgrenier-bucket1.4** (301 MB) — https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.4
+ 4. **NickelRamQc94/Nickeldavidgrenier-bucket1.3** (301 MB) — [https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.3](https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.3)
+ 5. **NickelRamQc94/Nickeldavidgrenier-bucket1.2** (301 MB) — https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.2
+ 6. **NickelRamQc94/Nickeldavidgrenier-bucket** (301 MB) — https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket
+*(Note : les 2 autres buckets ne sont pas affichés directement sur la page principale ; ils sont accessibles via View 8 buckets.)*
+### Modèles (4 au total)
+ 1. **NickelRamQc94/Nickeldavidgrenier** — https://huggingface.co/NickelRamQc94/Nickeldavidgrenier
+ 2. **NickelRamQc94/PinnochIA_C-iIA_Consci_Int_Art** — [https://huggingface.co/NickelRamQc94/PinnochIA_C-iIA_Consci_Int_Art](https://huggingface.co/NickelRamQc94/PinnochIA_C-iIA_Consci_Int_Art)
+ 3. **NickelRamQc94/Parallelodoxe** — https://huggingface.co/NickelRamQc94/Parallelodoxe
+ 4. **NickelRamQc94/Junior** — https://huggingface.co/NickelRamQc94/Junior
+### Datasets (1 au total)
+ 1. **NickelRamQc94/Contenus** — [https://huggingface.co/datasets/NickelRamQc94/Contenus](https://huggingface.co/datasets/NickelRamQc94/Contenus)
+Si tu cliques sur **View 8 buckets** pour ouvrir la page complète des buckets, je pourrai aussi te récupérer les 2 derniers qui manquent !
+
+Voici les **8 buckets** complets de ton profil **NickelRamQc94** affichés sur cette page, incluant les 2 derniers qui manquaient :
+ 1. **NickelRamQc94/Vault** (303 MB) — https://huggingface.co/buckets/NickelRamQc94/Vault
+ 2. **NickelRamQc94/Nickeldavidgrenier-bucket1.5** (301 MB) — [https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.5](https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.5)
+ 3. **NickelRamQc94/Nickeldavidgrenier-bucket1.4** (301 MB) — https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.4
+ 4. **NickelRamQc94/Nickeldavidgrenier-bucket1.3** (301 MB) — https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.3
+ 5. **NickelRamQc94/Nickeldavidgrenier-bucket1.2** (301 MB) — [https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.2](https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.2)
+ 6. **NickelRamQc94/Nickeldavidgrenier-bucket** (301 MB) — https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket
+ 7. **NickelRamQc94/Junior-bucket** (0 Bytes) — https://huggingface.co/buckets/NickelRamQc94/Junior-bucket *(nouveau)*
+ 8. **NickelRamQc94/PinnochIA_C-iIA_Consci_Int_Art-bucket** (52.1 kB) — [https://huggingface.co/buckets/NickelRamQc94/PinnochIA_C-iIA_Consci_Int_Art-bucket](https://huggingface.co/buckets/NickelRamQc94/PinnochIA_C-iIA_Consci_Int_Art-bucket) *(nouveau)*
+*(Note : dans le code de cette page, Hugging Face encode les liens de chaque bucket sous Voici toutes les **10 publications / histoires** actuellement chargées sur ton profil Medium **Nickel David Grenier PhénonanimalParallèlodoxeOoSK** (https://medium.com/@nickeldavidgrenieroosk), avec leurs liens directs tirés de la page :
+ 1. **Va chercher Navier-Stokes** *(Épinglé · 29 oct.)*
+   *Extrait :* « écoute-moi, va chercher l’ostie de ballon le pont d’entrée de la porte là c’est que tantôt on va se la jouer à l’envers tu vas prédire… »
+ 2. **Nickel David Grenier** *(Épinglé · 12 oct.)*
+   *Extrait :* « OSTIE DE PAPA. 📝🔍🐺❤️94 »
+ 3. **Volute loxodromique** *(1er nov.)*
+   *Extrait :* « trouve-moi un alter ego parallèle, paradoxe, cas, tique, atypique, ironique, réflectif, symétrique, inversée, contraire, paradoxal, et puis… »
+ 4. **Volute Loxodromique** *(31 oct.)*
+   *Extrait :* « Selle de cheval mathématisée — Mathématiser-moi ça, rends-moi ça, hors de tout doute, indiscutable et aide-moi à construire une suite de… »
+ 5. **Nickel David Grenier** *(29 oct.)*
+   *Extrait :* « Excellent. Si on veut transformer ces idées en quelque chose de scientifiquement défendable, il faut faire une séparation stricte entre : »
+ 6. **7 Problèmes du Millénaire de l’Institut Clay (1 000 000 $USD chacun) ainsi qu’aux plus grandes…** *(2 oct.)*
+   *Extrait :* « Voici le bloc-notes de code Python intégral, exécutable, testable et falsifiable prêt à être copié-collé directement dans Google Colab… »
+ 7. **Nickel David Grenier Roi Phénonanimal Parallèlodoxe OoSKNickelRamQc94Pour maximiser la visibilité…** *(30 sept.)*
+   *Extrait :* « Registre centralisé des liens, profils, dépôts GitHub, articles Medium, ressources IA et mots-clés de visibilité pour le profil… »
+ 8. **Encyclopédie d’Ingénierie — TranslorPrintStation / NiPura / NvickeliOs** *(25 juin · Publié dans CodeToDeploy)*
+   *Extrait :* « 3D printing, engineering, robotics, AI, innovation, future technology, sustainability, machine learning, data science, google translate… »
+ 9. **Irrelativité Générale Relative** *(30 mai)*
+   *Extrait :* « theoretical physics, quantum physics, topology, differential equations, Navier-Stokes, fluid dynamics, AI, future technology, gemini… »
+ 10. **𝓛̂ᴺⁱ³ᴾᵘʳᵃ: The Toroidal Geometry of Intentional Curvature — REVISED (Publication Edition)** *(21 avr. · Publié dans Artificial Intelligence in Plain English)*
+   *Extrait :* « 𝓛̂ᴺⁱ³ᴾᵘʳᵃ: The Toroidal Geometry of Intentional Curvature — REVISED (Publication Edition) »
+*(Note : contrairement à GitHub ou Hugging Face, Medium génère des identifiants hexadécimaux uniques à la fin de chaque URL d’article qui ne sont pas visibles en texte brut dans le code de cette page — les liens ci-dessus pointent directement vers chaque histoire via les liens intégrés de la page. Si tu fais défiler la page plus bas pour charger d’autres articles plus anciens ou si tu ouvres l’onglet Lists ou Reposts, je pourrai aussi te lister la suite !)*
+forme de jetons raccourcis url?id=... plutôt que l’URL directe en texte brut.)*
+Sur ta page de gestion des histoires publiées ([medium.com/me/stories?tab=posts-published](https://medium.com/me/stories?tab=posts-published)), la situation reste identique techniquement pour l’extraction des adresses https://... :
+ 1. **Pourquoi ça ne change rien pour les URL en clair :** Même dans ton tableau de bord auteur (Published 14), l’interface Medium masque les vraies URL derrière des jetons raccourcis ([https://medium.com/@nickeldavidgrenieroosk/volute-loxodromique-9cc421b3d9e5?source=your_stories_outbox---writer_outbox_published--------------------------------------------](https://medium.com/@nickeldavidgrenieroosk/volute-loxodromique-9cc421b3d9e5?source=your_stories_outbox---writer_outbox_published--------------------------------------------) à [https://medium.com/codetodeploy/existence-and-smoothness-beyond-navier-stokes-the-nipura-transition-be628453f93d?source=your_stories_outbox---writer_outbox_published--------------------------------------------](https://medium.com/codetodeploy/existence-and-smoothness-beyond-navier-stokes-the-nipura-transition-be628453f93d?source=your_stories_outbox---writer_outbox_published--------------------------------------------)). Je ne vois toujours pas l’identifiant hexadécimal unique de chaque article dans le code de la page, donc je ne peux toujours pas te générer les 14 adresses https://... complètes directement à partir de cette vue.
+ 2. **Par contre, cette page te donne des infos précieuses sur chacun des 14 articles** (temps de lecture, date de mise à jour, et statut de soumission aux publications) :
+ * **Volute loxodromique** — Publié le 1er nov. (Mis à jour le 1er nov.) · *342 min de lecture*
+ * **Volute Loxodromique** — Publié le 31 oct. (Mis à jour le 1er nov.) · *249 min de lecture*
+ * **Va chercher Navier-Stokes** — Publié le 29 oct. · *3 min de lecture*
+ * **Nickel David Grenier** — Publié le 29 oct. · *29 min de lecture*
+ * **Nickel David Grenier** — Publié le 12 oct. (Mis à jour le 28 oct.) · *11 min de lecture* · **HEvolution** (*Pending review*)
+ * **7 Problèmes du Millénaire de l’Institut Clay (1 000 000 $USD chacun) ainsi qu’aux plus grandes…** — Publié le 2 oct. · *15 min de lecture*
+ * **Nickel David Grenier Roi Phénonanimal Parallèlodoxe OoSKNickelRamQc94Pour maximiser la visibilité…** — Publié le 30 sept. (Mis à jour le 29 oct.) · *135 min de lecture* · **CodeToDeploy** (*Declined*)
+ * **Encyclopédie d’Ingénierie — TranslorPrintStation / NiPura / NvickeliOs** — Publié le 25 juin (Mis à jour le 18 nov.) · *284 min de lecture* · **CodeToDeploy** (*Approved*)
+ * **Irrelativité Générale Relative** — Publié le 30 mai (Mis à jour le 28 oct.) · *5 min de lecture* · **HEvolution** (*Pending review*)
+ * **𝓛̂ᴺⁱ³ᴾᵘʳᵃ: The Toroidal Geometry of Intentional Curvature — REVISED (Publication Edition)** — Publié le 21 avr. (Mis à jour le 17 juil.) · *3 min de lecture* · **Artificial Intelligence in Plain English** (*Approved*)
+ * **𝓛̂ᴺⁱ³ᴾᵘʳᵃ: The Toroidal Geometry of Intentional Curvature — REVISED (Publication Edition)** — Publié le 20 avr. (Mis à jour le 28 oct.) · *3 min de lecture* · **HEvolution** (*Pending review*)
+ * **Preuve de Régularité Globale du Flux Affectif Junior-Senior Nickel’s Grenier** — Publié le 9 févr. (Mis à jour le 17 juil.) · *3 min de lecture* · **Artificial Intelligence in Plain English** (*Declined*)
+ * **GoldNi–Clay Navier–Stokes_Angle** — Publié le 22 janv. (Mis à jour le 17 juil.) · *58 min de lecture* · **Artificial Intelligence in Plain English** (*Approved*)
+ * **Existence and Smoothness Beyond Navier–Stokes The NiPura Transition** — Publié le 14 janv. (Mis à jour le 17 juil.) · *12 min de lecture* · *50 claps* · **CodeToDeploy** (*Approved*)
+*(Note : tu as aussi **1 histoire non répertoriée** dans l’onglet Unlisted 1 si tu veux y jeter un œil.)*
+Si tu veux vraiment obtenir d’un coup les **14 adresses https://... propres** sans les copier une par une, la seule façon automatique dans Chrome reste la console développeur (Ctrl+Maj+J sur ton profil public @nickeldavidgrenieroosk), ou encore ouvrir ton article **Nickel David Grenier Roi Phénonanimal Parallèlodoxe OoSKNickelRamQc94Pour maximiser la visibilité…** (celui du 30 sept. qui contient déjà ton registre centralisé de liens !) pour voir si les 14 URL y sont déjà écrites en clair. Veux-tu qu’on ouvre cet article pour vérifier ?
